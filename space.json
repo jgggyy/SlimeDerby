@@ -1,8 +1,0 @@
-{
-  "description": "Slime Derby 果凍德比，CMY 基因配種與史萊姆物理賽跑遊戲。",
-  "entry": "client/dist/index.html",
-  "name": "果凍德比",
-  "platformVersion": 33,
-  "runtime": "typescript",
-  "slug": "guo-dong-de-bi"
-}
