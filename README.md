@@ -6,7 +6,7 @@
 
 - 本機開發：`npm install && npm run dev`
 - 建置：`npm install && npm run build`，產物在 `dist/`，丟到任何靜態主機（GitHub Pages、Netlify、Vercel…）即可。`base: "./"` 已設定，子路徑部署也能開。
-- GitHub Pages：repo 內含 `.github/workflows/deploy.yml`，在 Settings → Pages 選 GitHub Actions 後，push 到 `main` 會自動部署。
+- GitHub Pages：`npm run build` 後把 `dist/` 發佈到 Pages 即可（或自行新增 Actions workflow；目前 Muse 的 GitHub App 無 workflow 寫入權限，未能代推）。
 
 ## 存檔
 
